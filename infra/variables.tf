@@ -14,7 +14,7 @@ variable "docker_registry_password" {
 
 variable "docker_image_tag" {
   type = string
-  default = "docker.pkg.github.com/shabinder/cors-anywhere/server:latest"
+  default = "docker.pkg.github.com/rohan/cors-anywhere/server:latest"
 }
 
 variable "cors_anywhere_allow_list" {

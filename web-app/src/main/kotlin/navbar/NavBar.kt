@@ -1,5 +1,5 @@
 /*
- *  * Copyright (c)  2021  Shabinder Singh
+ *  * Copyright (c)  2021  Rohan Singh
  *  * This program is free software: you can redistribute it and/or modify
  *  * it under the terms of the GNU General Public License as published by
  *  * the Free Software Foundation, either version 3 of the License, or
@@ -83,7 +83,7 @@ private val navBar = functionComponent<NavBarProps>("NavBar") { props ->
                 }
             }
         }
-        styledA(href = "https://shabinder.github.io/SSPMusic/", target = "_blank") {
+        styledA(href = "https://rohan.github.io/SSPMusic/", target = "_blank") {
             css {
                 display = Display.flex
                 alignItems = Align.center
@@ -144,7 +144,7 @@ private val navBar = functionComponent<NavBarProps>("NavBar") { props ->
                 }
             }*/
 
-            styledA(href = "https://github.com/Shabinder/SSPMusic/") {
+            styledA(href = "https://github.com/Rohan/SSPMusic/") {
                 styledImg(src = "github.svg") {
                     css {
                         height = 42.px

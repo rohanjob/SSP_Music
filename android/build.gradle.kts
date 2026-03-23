@@ -1,5 +1,5 @@
 /*
- *  * Copyright (c)  2021  Shabinder Singh
+ *  * Copyright (c)  2021  Rohan Singh
  *  * This program is free software: you can redistribute it and/or modify
  *  * it under the terms of the GNU General Public License as published by
  *  * the Free Software Foundation, either version 3 of the License, or
@@ -25,7 +25,7 @@ plugins {
     id("ktlint-setup")
 }
 
-group = "com.shabinder"
+group = "com.rohan"
 version = Versions.versionName
 
 repositories {
@@ -50,7 +50,7 @@ android {
     buildToolsVersion = "30.0.3"
 
     defaultConfig {
-        applicationId = "com.shabinder.sspmusic"
+        applicationId = "com.rohan.sspmusic"
         minSdk = Versions.minSdkVersion
         targetSdk = Versions.targetSdkVersion
         versionCode = Versions.versionCode

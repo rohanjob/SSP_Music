@@ -1,0 +1,17 @@
+package com.rohan.common.database
+
+import co.touchlab.kermit.Logger
+import co.touchlab.kermit.NSLogLogger
+import com.rohan.database.Database
+import com.squareup.sqldelight.drivers.native.NativeSqliteDriver
+import org.koin.dsl.module
+
+@Suppress("RedundantNullableReturnType")
+actual fun databaseModule() = module {
+    single {
+        val driver = NativeSqliteDriver(Database.Schema, "Database.db")
+        SSPMusicDatabase(Database(driver))
+    }
+}
+
+actual fun getLogger(): Logger = NSLogLogger()

@@ -82,8 +82,8 @@ internal object GithubService {
                 put("content", rawContent.encodeBase64())
                 put("sha", sha)
                 /*put("committer", buildJsonObject {
-                    put("name","Shabinder Singh")
-                    put("email","dev.shabinder@gmail.com")
+                    put("name","Rohan Singh")
+                    put("email","dev.rohan@gmail.com")
                 })*/
             }
 

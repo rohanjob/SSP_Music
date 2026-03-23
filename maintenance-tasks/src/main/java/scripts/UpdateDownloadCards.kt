@@ -43,7 +43,7 @@ internal suspend fun updateDownloadCards(
 
     return getUpdatedContent(
         oldContent,
-        """<a href="https://github.com/Shabinder/SSPMusic/releases/latest"><img src="${getDownloadCard(totalDownloads)}" height="125" width="280" alt="Total Downloads"></a>""",
+        """<a href="https://github.com/Rohan/SSPMusic/releases/latest"><img src="${getDownloadCard(totalDownloads)}" height="125" width="280" alt="Total Downloads"></a>""",
         secrets.tagName
     )
 }

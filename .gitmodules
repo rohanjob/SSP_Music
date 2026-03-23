@@ -1,6 +1,6 @@
 [submodule "sspmusic-ios"]
 	path = sspmusic-ios
-	url = https://github.com/Shabinder/sspmusic-ios
+	url = https://github.com/Rohan/sspmusic-ios
 [submodule "ffmpeg/ffmpeg-android-maker"]
 	path = ffmpeg/ffmpeg-android-maker
-	url = https://github.com/Shabinder/ffmpeg-android-maker/
+	url = https://github.com/Rohan/ffmpeg-android-maker/

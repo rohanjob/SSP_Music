@@ -1,5 +1,5 @@
 /*
- *  * Copyright (c)  2021  Shabinder Singh
+ *  * Copyright (c)  2021  Rohan Singh
  *  * This program is free software: you can redistribute it and/or modify
  *  * it under the terms of the GNU General Public License as published by
  *  * the Free Software Foundation, either version 3 of the License, or
@@ -23,7 +23,7 @@ plugins {
 
 sqldelight {
     database("Database") {
-        packageName = "com.shabinder.database"
+        packageName = "com.rohan.database"
     }
 }
 

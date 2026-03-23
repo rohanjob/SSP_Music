@@ -31,13 +31,13 @@
 -keepclasseswithmembers class kotlinx.serialization.json.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
--keep class com.shabinder.** { *; }
+-keep class com.rohan.** { *; }
 -keep class com.mpatric.** { *; }
--keep,includedescriptorclasses class com.shabinder.**$$serializer { *; } # <-- change package name to your app's
--keepclassmembers class com.shabinder.** { # <-- change package name to your app's
+-keep,includedescriptorclasses class com.rohan.**$$serializer { *; } # <-- change package name to your app's
+-keepclassmembers class com.rohan.** { # <-- change package name to your app's
     *** Companion;
 }
--keepclasseswithmembers class com.shabinder.** { # <-- change package name to your app's
+-keepclasseswithmembers class com.rohan.** { # <-- change package name to your app's
     kotlinx.serialization.KSerializer serializer(...);
 }
 # Ktor

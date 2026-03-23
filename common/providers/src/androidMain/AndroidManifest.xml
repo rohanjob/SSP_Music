@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  ~  * Copyright (c)  2021  Shabinder Singh
+  ~  * Copyright (c)  2021  Rohan Singh
   ~  * This program is free software: you can redistribute it and/or modify
   ~  * it under the terms of the GNU General Public License as published by
   ~  * the Free Software Foundation, either version 3 of the License, or
@@ -15,6 +15,6 @@
   ~  *  along with this program.  If not, see <https://www.gnu.org/licenses/>.
   -->
 
-<manifest package="com.shabinder.common.providers" xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest package="com.rohan.common.providers" xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 </manifest>

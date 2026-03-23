@@ -1,5 +1,5 @@
 /*
- *  * Copyright (c)  2021  Shabinder Singh
+ *  * Copyright (c)  2021  Rohan Singh
  *  * This program is free software: you can redistribute it and/or modify
  *  * it under the terms of the GNU General Public License as published by
  *  * the Free Software Foundation, either version 3 of the License, or
@@ -16,7 +16,7 @@
 
 package list
 
-import com.shabinder.common.models.DownloadStatus
+import com.rohan.common.models.DownloadStatus
 import kotlinx.css.borderRadius
 import kotlinx.css.em
 import kotlinx.css.margin

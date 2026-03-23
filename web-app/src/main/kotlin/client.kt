@@ -1,5 +1,5 @@
 /*
- *  * Copyright (c)  2021  Shabinder Singh
+ *  * Copyright (c)  2021  Rohan Singh
  *  * This program is free software: you can redistribute it and/or modify
  *  * it under the terms of the GNU General Public License as published by
  *  * the Free Software Foundation, either version 3 of the License, or
@@ -15,12 +15,12 @@
  */
 
 import co.touchlab.kermit.Kermit
-import com.shabinder.common.core_components.analytics.AnalyticsManager
-import com.shabinder.common.core_components.file_manager.FileManager
-import com.shabinder.common.core_components.preference_manager.PreferenceManager
-import com.shabinder.common.di.ApplicationInit
-import com.shabinder.common.di.initKoin
-import com.shabinder.common.providers.FetchPlatformQueryResult
+import com.rohan.common.core_components.analytics.AnalyticsManager
+import com.rohan.common.core_components.file_manager.FileManager
+import com.rohan.common.core_components.preference_manager.PreferenceManager
+import com.rohan.common.di.ApplicationInit
+import com.rohan.common.di.initKoin
+import com.rohan.common.providers.FetchPlatformQueryResult
 import kotlinx.browser.document
 import kotlinx.browser.window
 import org.koin.core.component.KoinComponent

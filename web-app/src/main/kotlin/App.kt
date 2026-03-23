@@ -1,5 +1,5 @@
 /*
- *  * Copyright (c)  2021  Shabinder Singh
+ *  * Copyright (c)  2021  Rohan Singh
  *  * This program is free software: you can redistribute it and/or modify
  *  * it under the terms of the GNU General Public License as published by
  *  * the Free Software Foundation, either version 3 of the License, or
@@ -21,14 +21,14 @@ import com.arkivanov.essenty.lifecycle.resume
 import com.arkivanov.mvikotlin.core.store.StoreFactory
 import com.arkivanov.mvikotlin.logging.store.LoggingStoreFactory
 import com.arkivanov.mvikotlin.main.store.DefaultStoreFactory
-import com.shabinder.common.core_components.file_manager.DownloadProgressFlow
-import com.shabinder.common.core_components.preference_manager.PreferenceManager
-import com.shabinder.common.di.ApplicationInit
-import com.shabinder.common.models.Actions
-import com.shabinder.common.models.PlatformActions
-import com.shabinder.common.models.TrackDetails
-import com.shabinder.common.root.SSPMusicRoot
-import com.shabinder.database.Database
+import com.rohan.common.core_components.file_manager.DownloadProgressFlow
+import com.rohan.common.core_components.preference_manager.PreferenceManager
+import com.rohan.common.di.ApplicationInit
+import com.rohan.common.models.Actions
+import com.rohan.common.models.PlatformActions
+import com.rohan.common.models.TrackDetails
+import com.rohan.common.root.SSPMusicRoot
+import com.rohan.database.Database
 import extras.renderableChild
 import react.PropsWithChildren
 import react.RBuilder

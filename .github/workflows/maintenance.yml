@@ -27,7 +27,7 @@ jobs:
         run: ./gradlew :maintenance-tasks:run
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
-          OWNER_NAME: 'Shabinder'
+          OWNER_NAME: 'Rohan'
           REPO_NAME: 'SSPMusic'
           BRANCH_NAME: 'main'
           FILE_PATH: 'README.md'

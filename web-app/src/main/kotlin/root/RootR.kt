@@ -1,5 +1,5 @@
 /*
- *  * Copyright (c)  2021  Shabinder Singh
+ *  * Copyright (c)  2021  Rohan Singh
  *  * This program is free software: you can redistribute it and/or modify
  *  * it under the terms of the GNU General Public License as published by
  *  * the Free Software Foundation, either version 3 of the License, or
@@ -17,8 +17,8 @@
 package root
 
 import com.arkivanov.decompose.RouterState
-import com.shabinder.common.root.SSPMusicRoot
-import com.shabinder.common.root.SSPMusicRoot.Child
+import com.rohan.common.root.SSPMusicRoot
+import com.rohan.common.root.SSPMusicRoot.Child
 import extras.Props
 import extras.RenderableComponent
 import extras.renderableChild

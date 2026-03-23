@@ -5,7 +5,7 @@ plugins {
     application
 }
 
-group = "com.shabinder"
+group = "com.rohan"
 version = "1.0"
 
 repositories {

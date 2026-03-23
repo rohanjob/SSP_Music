@@ -1,5 +1,5 @@
 /*
- *  * Copyright (c)  2021  Shabinder Singh
+ *  * Copyright (c)  2021  Rohan Singh
  *  * This program is free software: you can redistribute it and/or modify
  *  * it under the terms of the GNU General Public License as published by
  *  * the Free Software Foundation, either version 3 of the License, or
@@ -23,7 +23,7 @@ plugins {
     id("ktlint-setup")
 }
 
-group = "com.shabinder"
+group = "com.rohan"
 version = Versions.versionName
 
 kotlin {
@@ -76,12 +76,12 @@ compose.desktop {
             modules("java.sql", "java.security.jgss", "jdk.crypto.ec")
             targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
             packageName = "SSP Music"
-            copyright = "© 2021 Shabinder. All rights reserved."
-            vendor = "Shabinder"
+            copyright = "© 2021 Rohan. All rights reserved."
+            vendor = "Rohan"
 
             val iconsRoot = project.file("src/jvmMain/resources/drawable")
             macOS {
-                bundleID = "com.shabinder.sspmusic"
+                bundleID = "com.rohan.sspmusic"
                 iconFile.set(iconsRoot.resolve("sspmusic.icns"))
             }
             windows {

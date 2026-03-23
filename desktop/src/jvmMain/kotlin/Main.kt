@@ -1,5 +1,5 @@
 /*
- *  * Copyright (c)  2021  Shabinder Singh
+ *  * Copyright (c)  2021  Rohan Singh
  *  * This program is free software: you can redistribute it and/or modify
  *  * it under the terms of the GNU General Public License as published by
  *  * the Free Software Foundation, either version 3 of the License, or
@@ -34,25 +34,25 @@ import com.arkivanov.essenty.lifecycle.LifecycleRegistry
 import com.arkivanov.mvikotlin.main.store.DefaultStoreFactory
 import com.github.kokorin.jaffree.JaffreeException
 import com.github.kokorin.jaffree.ffmpeg.FFmpeg
-import com.shabinder.common.di.*
-import com.shabinder.common.core_components.analytics.AnalyticsManager
-import com.shabinder.common.core_components.file_manager.DownloadProgressFlow
-import com.shabinder.common.core_components.file_manager.FileManager
-import com.shabinder.common.core_components.preference_manager.PreferenceManager
-import com.shabinder.common.core_components.utils.isInternetAccessible
-import com.shabinder.common.models.PlatformActions
-import com.shabinder.common.models.TrackDetails
-import com.shabinder.common.models.Actions
-import com.shabinder.common.providers.FetchPlatformQueryResult
-import com.shabinder.common.root.SSPMusicRoot
-import com.shabinder.common.translations.Strings
-import com.shabinder.common.uikit.SSPMusicLogo
-import com.shabinder.common.uikit.configurations.SSPMusicColors
-import com.shabinder.common.uikit.configurations.SSPMusicShapes
-import com.shabinder.common.uikit.configurations.SSPMusicTypography
-import com.shabinder.common.uikit.configurations.colorOffWhite
-import com.shabinder.common.uikit.screens.SSPMusicRootContent
-import com.shabinder.database.Database
+import com.rohan.common.di.*
+import com.rohan.common.core_components.analytics.AnalyticsManager
+import com.rohan.common.core_components.file_manager.DownloadProgressFlow
+import com.rohan.common.core_components.file_manager.FileManager
+import com.rohan.common.core_components.preference_manager.PreferenceManager
+import com.rohan.common.core_components.utils.isInternetAccessible
+import com.rohan.common.models.PlatformActions
+import com.rohan.common.models.TrackDetails
+import com.rohan.common.models.Actions
+import com.rohan.common.providers.FetchPlatformQueryResult
+import com.rohan.common.root.SSPMusicRoot
+import com.rohan.common.translations.Strings
+import com.rohan.common.uikit.SSPMusicLogo
+import com.rohan.common.uikit.configurations.SSPMusicColors
+import com.rohan.common.uikit.configurations.SSPMusicShapes
+import com.rohan.common.uikit.configurations.SSPMusicTypography
+import com.rohan.common.uikit.configurations.colorOffWhite
+import com.rohan.common.uikit.screens.SSPMusicRootContent
+import com.rohan.database.Database
 import kotlinx.coroutines.runBlocking
 import java.awt.Desktop
 import java.awt.Toolkit
@@ -103,7 +103,7 @@ fun main() {
     }
 
     // Download Tracking for Desktop Apps for Now will be measured using `GitHub Releases`
-    // https://tooomm.github.io/github-release-stats/?username=Shabinder&repository=SSPMusic
+    // https://tooomm.github.io/github-release-stats/?username=Rohan&repository=SSPMusic
 }
 
 private fun sspMusicRoot(componentContext: ComponentContext): SSPMusicRoot =
@@ -159,7 +159,7 @@ private fun sspMusicRoot(componentContext: ComponentContext): SSPMusicRoot =
                     openLink("https://razorpay.com/payment-button/pl_GnKuuDBdBu0ank/view/?utm_source=payment_button&utm_medium=button&utm_campaign=payment_button")
                 }
 
-                override fun shareApp() = openLink("https://github.com/Shabinder/SSPMusic")
+                override fun shareApp() = openLink("https://github.com/Rohan/SSPMusic")
                 override fun copyToClipboard(text: String) {
                     val data = StringSelection(text)
                     val cb: Clipboard = Toolkit.getDefaultToolkit().systemClipboard

@@ -1,5 +1,5 @@
 /*
- *  * Copyright (c)  2021  Shabinder Singh
+ *  * Copyright (c)  2021  Rohan Singh
  *  * This program is free software: you can redistribute it and/or modify
  *  * it under the terms of the GNU General Public License as published by
  *  * the Free Software Foundation, either version 3 of the License, or
@@ -16,7 +16,7 @@
 
 package home
 
-import com.shabinder.common.main.SSPMusicMain
+import com.rohan.common.main.SSPMusicMain
 import extras.Props
 import extras.RStateWrapper
 import extras.RenderableComponent
@@ -95,8 +95,8 @@ private val platformIconList = mapOf(
     //"youtube_music.svg" to "https://music.youtube.com/"
 )
 private val badges = mapOf(
-    "https://img.shields.io/github/v/release/Shabinder/SSPMusic?color=7885FF&label=SSPMusic&logo=android&style=for-the-badge"
-            to "https://github.com/Shabinder/SSPMusic/releases/latest/",
-    "https://img.shields.io/github/downloads/Shabinder/SSPMusic/total?style=for-the-badge&logo=android&color=17B2E7"
-            to "https://github.com/Shabinder/SSPMusic/releases/latest/"
+    "https://img.shields.io/github/v/release/Rohan/SSPMusic?color=7885FF&label=SSPMusic&logo=android&style=for-the-badge"
+            to "https://github.com/Rohan/SSPMusic/releases/latest/",
+    "https://img.shields.io/github/downloads/Rohan/SSPMusic/total?style=for-the-badge&logo=android&color=17B2E7"
+            to "https://github.com/Rohan/SSPMusic/releases/latest/"
 )

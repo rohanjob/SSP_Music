@@ -6,7 +6,7 @@ plugins {
     application
 }
 
-group = "com.shabinder"
+group = "com.rohan"
 version = Versions.versionCode
 
 repositories {
