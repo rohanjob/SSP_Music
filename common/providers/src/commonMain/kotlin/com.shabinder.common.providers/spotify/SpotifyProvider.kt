@@ -75,11 +75,11 @@ class SpotifyProvider(
         val type = spotifyLink.substringBeforeLast('/', "Error").substringAfterLast('/')
 
         if (type == "Error" || link == "Error") {
-            throw SpotiFlyerException.LinkInvalid(fullLink)
+            throw SSPMusicException.LinkInvalid(fullLink)
         }
 
         if (type == "episode" || type == "show") {
-            throw SpotiFlyerException.FeatureNotImplementedYet(
+            throw SSPMusicException.FeatureNotImplementedYet(
                 "Support for Spotify's ${type.toUpperCase()} isn't implemented yet"
             )
         }
@@ -170,13 +170,13 @@ class SpotifyProvider(
                     coverUrl = playlistObject.images?.firstOrNull()?.url.toString()
                 }
                 "episode" -> { // TODO
-                    throw SpotiFlyerException.FeatureNotImplementedYet()
+                    throw SSPMusicException.FeatureNotImplementedYet()
                 }
                 "show" -> { // TODO
-                    throw SpotiFlyerException.FeatureNotImplementedYet()
+                    throw SSPMusicException.FeatureNotImplementedYet()
                 }
                 else -> {
-                    throw SpotiFlyerException.LinkInvalid("Provide: Spotify, Type:$type -> Link:$link")
+                    throw SSPMusicException.LinkInvalid("Provide: Spotify, Type:$type -> Link:$link")
                 }
             }
         }

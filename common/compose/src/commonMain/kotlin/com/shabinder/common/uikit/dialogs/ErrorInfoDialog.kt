@@ -28,7 +28,7 @@ import androidx.compose.ui.unit.dp
 import com.shabinder.common.models.Actions
 import com.shabinder.common.translations.Strings
 import com.shabinder.common.uikit.Dialog
-import com.shabinder.common.uikit.configurations.SpotiFlyerTypography
+import com.shabinder.common.uikit.configurations.SSPMusicTypography
 import com.shabinder.common.uikit.configurations.colorAccent
 
 typealias ErrorInfoDialogCallBacks = Pair<openAction, dismissAction>
@@ -47,7 +47,7 @@ fun ErrorInfoDialog(error: Throwable): ErrorInfoDialogCallBacks {
             Column(Modifier.padding(16.dp)) {
                 Text(
                     Strings.whatWentWrong(),
-                    style = SpotiFlyerTypography.h5,
+                    style = SSPMusicTypography.h5,
                     textAlign = TextAlign.Center,
                     color = colorAccent,
                     modifier = Modifier.padding(vertical = 4.dp).fillMaxWidth()

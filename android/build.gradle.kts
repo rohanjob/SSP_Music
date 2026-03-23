@@ -50,7 +50,7 @@ android {
     buildToolsVersion = "30.0.3"
 
     defaultConfig {
-        applicationId = "com.shabinder.spotiflyer"
+        applicationId = "com.shabinder.sspmusic"
         minSdk = Versions.minSdkVersion
         targetSdk = Versions.targetSdkVersion
         versionCode = Versions.versionCode

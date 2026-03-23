@@ -3,7 +3,7 @@ package com.shabinder.common.providers.utils
 import com.shabinder.common.core_components.file_manager.finalOutputDir
 import com.shabinder.common.models.DownloadStatus
 import com.shabinder.common.models.NativeAtomicReference
-import com.shabinder.common.models.SpotiFlyerException
+import com.shabinder.common.models.SSPMusicException
 import com.shabinder.common.models.TrackDetails
 import com.shabinder.common.models.spotify.Source
 import com.shabinder.common.models.spotify.Track
@@ -30,7 +30,7 @@ object SpotifyUtils {
         val token = spotifyToken ?: authenticateSpotify().component1()?.access_token
         return if (token == null) {
             println("Spotify Auth Failed: Please Check your Network Connection")
-            throw SpotiFlyerException.NoInternetException()
+            throw SSPMusicException.NoInternetException()
         } else {
             println("Spotify Token: $token")
             HttpClient {

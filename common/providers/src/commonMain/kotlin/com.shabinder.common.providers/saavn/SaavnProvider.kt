@@ -58,7 +58,7 @@ class SaavnProvider(
                     }
                 }
                 else -> {
-                    throw SpotiFlyerException.LinkInvalid(fullLink)
+                    throw SSPMusicException.LinkInvalid(fullLink)
                 }
             }
         }

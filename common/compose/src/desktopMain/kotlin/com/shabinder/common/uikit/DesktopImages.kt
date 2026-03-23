@@ -72,7 +72,7 @@ actual fun ShareImage() = getCachedPainter("drawable/ic_share_open.xml")
 actual fun PlaceHolderImage() = getCachedPainter("drawable/music.xml")
 
 @Composable
-actual fun SpotiFlyerLogo() = getCachedPainter("drawable/ic_spotiflyer_logo.xml")
+actual fun SSPMusicLogo() = getCachedPainter("drawable/ic_sspmusic_logo.xml")
 
 @Composable
 actual fun HeartIcon() =

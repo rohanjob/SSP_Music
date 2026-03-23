@@ -83,19 +83,19 @@ private val navBar = functionComponent<NavBarProps>("NavBar") { props ->
                 }
             }
         }
-        styledA(href = "https://shabinder.github.io/SpotiFlyer/", target = "_blank") {
+        styledA(href = "https://shabinder.github.io/SSPMusic/", target = "_blank") {
             css {
                 display = Display.flex
                 alignItems = Align.center
             }
-            styledImg(src = "spotiflyer.svg", alt = "Logo") {
+            styledImg(src = "sspmusic.svg", alt = "Logo") {
                 css {
                     height = 42.px
                     width = 42.px
                 }
             }
             styledH1 {
-                +"SpotiFlyer"
+                +"SSP Music"
                 attrs {
                     id = "appName"
                 }
@@ -144,7 +144,7 @@ private val navBar = functionComponent<NavBarProps>("NavBar") { props ->
                 }
             }*/
 
-            styledA(href = "https://github.com/Shabinder/SpotiFlyer/") {
+            styledA(href = "https://github.com/Shabinder/SSPMusic/") {
                 styledImg(src = "github.svg") {
                     css {
                         height = 42.px

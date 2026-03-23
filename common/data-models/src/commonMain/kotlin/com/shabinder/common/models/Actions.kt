@@ -29,7 +29,7 @@ interface Actions {
     // Donate Money
     fun giveDonation()
 
-    // Share SpotiFlyer App
+    // Share SSPMusic App
     fun shareApp()
 
     // Copy to Clipboard

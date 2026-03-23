@@ -2,9 +2,9 @@ terraform {
   backend "artifactory" {
     // -backend-config="username=xxx@xxx.com" \
     // -backend-config="password=xxxxxx" \
-    url     = "https://spotiflyer.jfrog.io/artifactory"
+    url     = "https://sspmusic.jfrog.io/artifactory"
     repo    = "terraform-state"
-    subpath = "SpotiFlyer"
+    subpath = "SSPMusic"
   }
 }
 
@@ -14,7 +14,7 @@ provider "azurerm" {
 
 resource "azurerm_resource_group" "main" {
   location = "westeurope"
-  name     = "SpotiFlyer"
+  name     = "SSPMusic"
 }
 
 resource "azurerm_application_insights" "main" {

@@ -1,4 +1,4 @@
-title = SpotiFlyer
+title = SSPMusic
 about = کے بارے میں
 history = تاریخ
 donate = عطیہ کریں
@@ -33,7 +33,7 @@ queued = قطار میں لگ گیا
 setDownloadDirectory = ڈاؤن لوڈ ڈائرکٹری سیٹ کریں
 downloadDirectorySetTo =  ڈاؤن لوڈ ڈائرکٹری اس پر سیٹ ھوگیا ھے: {0}
 noWriteAccess = ٰٓاس پر رائٹ رسائی نھیں ھے: {0}، واپس پچھلے پر واپس جارھاھے
-shareMessage = ارے، اس بہترین میوزک ڈاؤنلوڈر کو چیک کریں http://github.com/Shabinder/SpotiFlyer
+shareMessage = ارے، اس بہترین میوزک ڈاؤنلوڈر کو چیک کریں http://github.com/Shabinder/SSPMusic
 grantAnalytics = تجزیات کو گرانٹ کریں
 noInternetConnection = کوئی انٹرنیٹ کنکشن نہیں
 checkInternetConnection = براہ کرم اپنا نیٹ ورک کنکشن چیک کریں۔
@@ -46,7 +46,7 @@ backgroundRunningReason = سسٹم میں رکاوٹ کے بغیر تمام گا
 no = نھیں
 yes = ضرور
 
-acraNotificationTitle = SpotiFlyer کریش ہو گیا۔
+acraNotificationTitle = SSPMusic کریش ہو گیا۔
 acraNotificationText = براہ کرم کریش رپورٹ ایپ ڈیولپرز کو ارسال کریں، تاکہ یہ افسوسناک واقعہ دوبارہ پیش نہ آئے۔
 
 albumArt = البم آرٹ
@@ -77,7 +77,7 @@ featureUnImplemented = خصوصیت ابھی لاگو نہیں ہوا۔
 minute = منٹ
 second = سیکنڈ
 
-spotiflyerLogo = SpotiFlyer لوگو
+sspmusicLogo = SSPMusic لوگو
 backButton = پیچھے جانے کا بٹن
 infoTab = معلومات کا ٹیب
 historyTab = تاریخ ٹیب

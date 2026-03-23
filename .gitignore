@@ -6,7 +6,7 @@ build/
 .gradle/
 terraform.tfvars
 .terraform/
-/spotiflyer-ios/Pods/
+/sspmusic-ios/Pods/
 /fastlane/report.xml
 /fastlane/README.md
 Gemfile

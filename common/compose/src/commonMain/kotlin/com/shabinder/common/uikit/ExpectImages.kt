@@ -50,7 +50,7 @@ expect fun ShareImage(): Painter
 expect fun PlaceHolderImage(): Painter
 
 @Composable
-expect fun SpotiFlyerLogo(): Painter
+expect fun SSPMusicLogo(): Painter
 
 @Composable
 expect fun SpotifyLogo(): Painter

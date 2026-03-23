@@ -20,8 +20,8 @@ actual fun Dialog(
         androidx.compose.ui.window.Dialog(
             onDismiss,
             state = DialogState(width = 350.dp, height = 340.dp),
-            title = "SpotiFlyer",
-            icon = BitmapPainter(useResource("drawable/spotiflyer.png", ::loadImageBitmap))
+            title = "SSP Music",
+            icon = BitmapPainter(useResource("drawable/sspmusic.png", ::loadImageBitmap))
         ) {
             content()
         }

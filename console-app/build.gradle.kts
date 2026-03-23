@@ -15,7 +15,7 @@ repositories {
 
 application {
     mainClass.set("MainKt")
-    applicationName = "spotiflyer-console-app"
+    applicationName = "sspmusic-console-app"
 }
 
 dependencies {

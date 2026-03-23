@@ -70,7 +70,7 @@ actual fun ShareImage() = getCachedPainter(R.drawable.ic_share_open)
 actual fun PlaceHolderImage() = getCachedPainter(R.drawable.ic_song_placeholder)
 
 @Composable
-actual fun SpotiFlyerLogo() = getCachedPainter(R.drawable.ic_spotiflyer_logo)
+actual fun SSPMusicLogo() = getCachedPainter(R.drawable.ic_sspmusic_logo)
 
 @Composable
 actual fun HeartIcon() = painterResource(R.drawable.ic_heart)

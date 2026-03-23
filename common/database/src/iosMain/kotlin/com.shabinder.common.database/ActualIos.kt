@@ -10,7 +10,7 @@ import org.koin.dsl.module
 actual fun databaseModule() = module {
     single {
         val driver = NativeSqliteDriver(Database.Schema, "Database.db")
-        SpotiFlyerDatabase(Database(driver))
+        SSPMusicDatabase(Database(driver))
     }
 }
 

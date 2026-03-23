@@ -20,7 +20,7 @@ import io.github.shabinder.TargetPlatforms
 import io.github.shabinder.activePlatform
 
 sealed class CorsProxy(open val url: String) {
-    data class SelfHostedCorsProxy(override val url: String = "https://cors.spotiflyer.ml/cors/" /*"https://spotiflyer.azurewebsites.net/"*/) : CorsProxy(url)
+    data class SelfHostedCorsProxy(override val url: String = "https://cors.sspmusic.ml/cors/" /*"https://sspmusic.azurewebsites.net/"*/) : CorsProxy(url)
     data class PublicProxyWithExtension(override val url: String = "https://cors.bridged.cc/") : CorsProxy(url)
 
     fun toggle(mode: CorsProxy? = null): CorsProxy {

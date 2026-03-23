@@ -23,7 +23,7 @@ plugins {
 
 fun org.jetbrains.kotlin.gradle.dsl.KotlinNativeBinaryContainer.generateFramework() {
     framework {
-        baseName = "SpotiFlyer"
+        baseName = "SSP Music"
         linkerOpts.add("-lsqlite3")
         export(project(":common:dependency-injection"))
         export(project(":common:data-models"))

@@ -32,7 +32,7 @@ val transparent = Color(0x00000000)
 val black = Color(0xFF000000)
 val lightGray = Color(0xFFCCCCCC)
 
-val SpotiFlyerColors = darkColors(
+val SSPMusicColors = darkColors(
     primary = colorPrimary,
     onPrimary = black,
     primaryVariant = colorPrimaryDark,

@@ -3,7 +3,7 @@ package com.shabinder.common.core_components.media_converter
 import android.content.Context
 import android.util.Log
 import com.shabinder.common.models.AudioQuality
-import com.shabinder.common.models.SpotiFlyerException
+import com.shabinder.common.models.SSPMusicException
 import kotlinx.coroutines.delay
 import nl.bravobit.ffmpeg.ExecuteBinaryResponseHandler
 import nl.bravobit.ffmpeg.FFmpeg
@@ -57,11 +57,11 @@ class AndroidMediaConverter(private val appContext: Context) : MediaConverter() 
             }
         )
         while (progressing) {
-            if (timeout < 0) throw SpotiFlyerException.MP3ConversionFailed("$error Conversion Timeout for $inputFilePath")
+            if (timeout < 0) throw SSPMusicException.MP3ConversionFailed("$error Conversion Timeout for $inputFilePath")
             delay(progressDelayCheck)
             timeout -= progressDelayCheck
         }
-        if(error.isNotBlank()) throw SpotiFlyerException.MP3ConversionFailed(error)
+        if(error.isNotBlank()) throw SSPMusicException.MP3ConversionFailed(error)
         // Return output file path after successful conversion
         outputFilePath
     }

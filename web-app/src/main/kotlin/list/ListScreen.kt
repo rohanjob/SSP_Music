@@ -16,8 +16,8 @@
 
 package list
 
-import com.shabinder.common.list.SpotiFlyerList
-import com.shabinder.common.list.SpotiFlyerList.State
+import com.shabinder.common.list.SSPMusicList
+import com.shabinder.common.list.SSPMusicList.State
 import extras.Props
 import extras.RStateWrapper
 import extras.RenderableComponent
@@ -31,8 +31,8 @@ import styled.styledSection
 
 
 class ListScreen(
-    props: Props<SpotiFlyerList>,
-) : RenderableComponent<SpotiFlyerList, RStateWrapper<State>>(
+    props: Props<SSPMusicList>,
+) : RenderableComponent<SSPMusicList, RStateWrapper<State>>(
     props,
     initialState = RStateWrapper(props.component.model.value)
 ) {

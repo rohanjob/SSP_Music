@@ -6,7 +6,7 @@
     android:paddingTop="20dp">
     <!-- Your product logo - 144dp color version of your app icon -->
     <item
-        android:drawable="@drawable/spotiflyer"
+        android:drawable="@drawable/sspmusic"
         android:gravity="center">
     </item>
 </layer-list>

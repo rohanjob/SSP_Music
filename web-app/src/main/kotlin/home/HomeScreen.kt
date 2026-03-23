@@ -16,7 +16,7 @@
 
 package home
 
-import com.shabinder.common.main.SpotiFlyerMain
+import com.shabinder.common.main.SSPMusicMain
 import extras.Props
 import extras.RStateWrapper
 import extras.RenderableComponent
@@ -28,8 +28,8 @@ import styled.css
 import styled.styledDiv
 
 class HomeScreen(
-    props: Props<SpotiFlyerMain>,
-) : RenderableComponent<SpotiFlyerMain, RStateWrapper<SpotiFlyerMain.State>>(
+    props: Props<SSPMusicMain>,
+) : RenderableComponent<SSPMusicMain, RStateWrapper<SSPMusicMain.State>>(
     props,
     initialState = RStateWrapper(props.component.model.value)
 ) {
@@ -95,8 +95,8 @@ private val platformIconList = mapOf(
     //"youtube_music.svg" to "https://music.youtube.com/"
 )
 private val badges = mapOf(
-    "https://img.shields.io/github/v/release/Shabinder/SpotiFlyer?color=7885FF&label=SpotiFlyer&logo=android&style=for-the-badge"
-            to "https://github.com/Shabinder/SpotiFlyer/releases/latest/",
-    "https://img.shields.io/github/downloads/Shabinder/SpotiFlyer/total?style=for-the-badge&logo=android&color=17B2E7"
-            to "https://github.com/Shabinder/SpotiFlyer/releases/latest/"
+    "https://img.shields.io/github/v/release/Shabinder/SSPMusic?color=7885FF&label=SSPMusic&logo=android&style=for-the-badge"
+            to "https://github.com/Shabinder/SSPMusic/releases/latest/",
+    "https://img.shields.io/github/downloads/Shabinder/SSPMusic/total?style=for-the-badge&logo=android&color=17B2E7"
+            to "https://github.com/Shabinder/SSPMusic/releases/latest/"
 )

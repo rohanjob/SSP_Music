@@ -17,7 +17,7 @@
 package com.shabinder.common.providers.spotify.requests
 
 import com.shabinder.common.core_components.preference_manager.PreferenceManager
-import com.shabinder.common.models.SpotiFlyerException
+import com.shabinder.common.models.SSPMusicException
 import com.shabinder.common.models.event.coroutines.SuspendableEvent
 import com.shabinder.common.models.Actions
 import com.shabinder.common.models.spotify.TokenData
@@ -40,7 +40,7 @@ suspend fun authenticateSpotify(): SuspendableEvent<TokenData, Throwable> = Susp
                 append("grant_type", "client_credentials")
             })
         }
-    } else throw SpotiFlyerException.NoInternetException()
+    } else throw SSPMusicException.NoInternetException()
 }
 
 @SharedImmutable

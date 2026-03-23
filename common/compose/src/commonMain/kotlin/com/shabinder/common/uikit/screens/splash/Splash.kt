@@ -31,8 +31,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.shabinder.common.translations.Strings
 import com.shabinder.common.uikit.HeartIcon
-import com.shabinder.common.uikit.SpotiFlyerLogo
-import com.shabinder.common.uikit.configurations.SpotiFlyerTypography
+import com.shabinder.common.uikit.SSPMusicLogo
+import com.shabinder.common.uikit.configurations.SSPMusicTypography
 import com.shabinder.common.uikit.configurations.colorAccent
 import com.shabinder.common.uikit.configurations.colorPrimary
 import kotlinx.coroutines.delay
@@ -51,7 +51,7 @@ fun Splash(modifier: Modifier = Modifier, onTimeout: () -> Unit) {
             currentOnTimeout()
         }
 
-        Image(SpotiFlyerLogo(), Strings.spotiflyerLogo(),modifier = Modifier.fillMaxSize())
+        Image(SSPMusicLogo(), Strings.sspmusicLogo(),modifier = Modifier.fillMaxSize())
         MadeInIndia(Modifier.align(Alignment.BottomCenter))
     }
 }
@@ -84,7 +84,7 @@ fun MadeInIndia(
         }
         Text(
             Strings.byDeveloperName(),
-            style = SpotiFlyerTypography.h6,
+            style = SSPMusicTypography.h6,
             color = colorAccent,
             fontSize = 14.sp
         )

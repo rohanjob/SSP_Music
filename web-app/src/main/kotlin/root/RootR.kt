@@ -17,8 +17,8 @@
 package root
 
 import com.arkivanov.decompose.RouterState
-import com.shabinder.common.root.SpotiFlyerRoot
-import com.shabinder.common.root.SpotiFlyerRoot.Child
+import com.shabinder.common.root.SSPMusicRoot
+import com.shabinder.common.root.SSPMusicRoot.Child
 import extras.Props
 import extras.RenderableComponent
 import extras.renderableChild
@@ -27,7 +27,7 @@ import list.ListScreen
 import navbar.NavBar
 import react.RBuilder
 
-class RootR(props: Props<SpotiFlyerRoot>) : RenderableComponent<SpotiFlyerRoot, State>(
+class RootR(props: Props<SSPMusicRoot>) : RenderableComponent<SSPMusicRoot, State>(
     props = props,
     initialState = State(routerState = props.component.routerState.value)
 ) {

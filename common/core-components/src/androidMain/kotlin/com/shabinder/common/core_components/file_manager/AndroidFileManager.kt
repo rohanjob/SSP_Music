@@ -30,7 +30,7 @@ import com.shabinder.common.core_components.media_converter.setId3v2TagsAndSaveF
 import com.shabinder.common.core_components.parallel_executor.ParallelExecutor
 import com.shabinder.common.core_components.picture.Picture
 import com.shabinder.common.core_components.preference_manager.PreferenceManager
-import com.shabinder.common.database.SpotiFlyerDatabase
+import com.shabinder.common.database.SSPMusicDatabase
 import com.shabinder.common.di.getMemoryEfficientBitmap
 import com.shabinder.common.models.TrackDetails
 import com.shabinder.common.models.dispatcherIO
@@ -62,7 +62,7 @@ class AndroidFileManager(
     override val logger: Kermit,
     override val preferenceManager: PreferenceManager,
     override val mediaConverter: MediaConverter,
-    spotiFlyerDatabase: SpotiFlyerDatabase
+    sspMusicDatabase: SSPMusicDatabase
 ) : FileManager {
     @Suppress("DEPRECATION")
     private val defaultBaseDir =
@@ -74,7 +74,7 @@ class AndroidFileManager(
 
     // fun call in order to always access Updated Value
     override fun defaultDir(): String = (preferenceManager.downloadDir ?: defaultBaseDir) +
-            File.separator + "SpotiFlyer" + File.separator
+            File.separator + "SSP Music" + File.separator
 
     override fun isPresent(path: String): Boolean = File(path).exists()
 
@@ -231,5 +231,5 @@ class AndroidFileManager(
     * */
     private val parallelExecutor = ParallelExecutor(Dispatchers.IO, 2)
 
-    override val db: Database? = spotiFlyerDatabase.instance
+    override val db: Database? = sspMusicDatabase.instance
 }

@@ -22,7 +22,7 @@ import com.shabinder.common.core_components.media_converter.MediaConverter
 import com.shabinder.common.core_components.picture.Picture
 import com.shabinder.common.core_components.preference_manager.PreferenceManager
 import com.shabinder.common.core_components.saveAs
-import com.shabinder.common.database.SpotiFlyerDatabase
+import com.shabinder.common.database.SSPMusicDatabase
 import com.shabinder.common.models.DownloadResult
 import com.shabinder.common.models.DownloadStatus
 import com.shabinder.common.models.TrackDetails
@@ -49,7 +49,7 @@ class WebFileManager(
     override val logger: Kermit,
     override val preferenceManager: PreferenceManager,
     override val mediaConverter: MediaConverter,
-    spotiFlyerDatabase: SpotiFlyerDatabase,
+    sspMusicDatabase: SSPMusicDatabase,
 ) : FileManager {
     /*init {
         createDirectories()
@@ -61,10 +61,10 @@ class WebFileManager(
     override fun fileSeparator(): String = "/"
 
     override fun imageCacheDir(): String = "TODO" +
-            fileSeparator() + "SpotiFlyer/.images" + fileSeparator()
+            fileSeparator() + "SSPMusic/.images" + fileSeparator()
 
     override fun defaultDir(): String = "TODO" + fileSeparator() +
-            "SpotiFlyer" + fileSeparator()
+            "SSP Music" + fileSeparator()
 
     override fun isPresent(path: String): Boolean = false
 
@@ -135,7 +135,7 @@ class WebFileManager(
 
     private suspend fun freshImage(url: String): ImageBitmap? = null
 
-    override val db: Database? = spotiFlyerDatabase.instance
+    override val db: Database? = sspMusicDatabase.instance
 }
 
 fun ByteArray.toArrayBuffer(): ArrayBuffer {

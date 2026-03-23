@@ -23,7 +23,7 @@ import com.shabinder.common.database.DownloadRecordDatabaseQueries
 import com.shabinder.common.models.AudioFormat
 import com.shabinder.common.models.AudioQuality
 import com.shabinder.common.models.PlatformQueryResult
-import com.shabinder.common.models.SpotiFlyerException
+import com.shabinder.common.models.SSPMusicException
 import com.shabinder.common.models.TrackDetails
 import com.shabinder.common.models.dispatcherIO
 import com.shabinder.common.models.event.coroutines.SuspendableEvent
@@ -84,7 +84,7 @@ class FetchPlatformQueryResult(
                 soundCloudProvider.query(link)
 
             else -> {
-                SuspendableEvent.error(SpotiFlyerException.LinkInvalid(link))
+                SuspendableEvent.error(SSPMusicException.LinkInvalid(link))
             }
         }
         result.success {
@@ -201,7 +201,7 @@ class FetchPlatformQueryResult(
             }
         }
         return if (downloadLink.isNullOrBlank()) SuspendableEvent.error(
-            SpotiFlyerException.DownloadLinkFetchFailed(errorTrace)
+            SSPMusicException.DownloadLinkFetchFailed(errorTrace)
         ) else {
             track.audioFormat = audioFormat
             SuspendableEvent.success(Pair(downloadLink.requireNotNull(), audioQuality))

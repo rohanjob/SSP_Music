@@ -75,24 +75,24 @@ compose.desktop {
         nativeDistributions {
             modules("java.sql", "java.security.jgss", "jdk.crypto.ec")
             targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
-            packageName = "SpotiFlyer"
+            packageName = "SSP Music"
             copyright = "© 2021 Shabinder. All rights reserved."
             vendor = "Shabinder"
 
             val iconsRoot = project.file("src/jvmMain/resources/drawable")
             macOS {
-                bundleID = "com.shabinder.spotiflyer"
-                iconFile.set(iconsRoot.resolve("spotiflyer.icns"))
+                bundleID = "com.shabinder.sspmusic"
+                iconFile.set(iconsRoot.resolve("sspmusic.icns"))
             }
             windows {
-                iconFile.set(iconsRoot.resolve("spotiflyer.ico"))
+                iconFile.set(iconsRoot.resolve("sspmusic.ico"))
                 // Wondering what the heck is this? See : https://wixtoolset.org/documentation/manual/v3/howtos/general/generate_guids.html
                 // https://www.guidgen.com/
                 upgradeUuid = "50dac393-a24f-48a6-89c6-9218b24a5291"
                 menuGroup = packageName
             }
             linux {
-                iconFile.set(iconsRoot.resolve("spotiflyer.png"))
+                iconFile.set(iconsRoot.resolve("sspmusic.png"))
             }
         }
     }

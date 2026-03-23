@@ -39,7 +39,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.shabinder.common.uikit.configurations.SpotiFlyerTypography
+import com.shabinder.common.uikit.configurations.SSPMusicTypography
 import com.shabinder.common.uikit.configurations.colorOffWhite
 import kotlinx.coroutines.GlobalScope
 import kotlinx.coroutines.delay
@@ -77,7 +77,7 @@ actual fun Toast(
                         color = Color(210, 210, 210),
                         textAlign = TextAlign.Center,
                         overflow = TextOverflow.Ellipsis,
-                        style = SpotiFlyerTypography.body2,
+                        style = SSPMusicTypography.body2,
                         modifier = Modifier.padding(8.dp)
                     )
                 }

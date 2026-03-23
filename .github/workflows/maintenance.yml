@@ -28,7 +28,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
           OWNER_NAME: 'Shabinder'
-          REPO_NAME: 'SpotiFlyer'
+          REPO_NAME: 'SSPMusic'
           BRANCH_NAME: 'main'
           FILE_PATH: 'README.md'
           IMAGE_DESCRIPTION: 'Analytics'

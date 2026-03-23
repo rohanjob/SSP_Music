@@ -24,7 +24,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "spotiflyer"
+rootProject.name = "sspmusic"
 
 include(
     ":common:database",

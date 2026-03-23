@@ -2,7 +2,7 @@ package com.shabinder.common.providers.saavn.requests
 
 import co.touchlab.kermit.Kermit
 import com.shabinder.common.models.AudioQuality
-import com.shabinder.common.models.SpotiFlyerException
+import com.shabinder.common.models.SSPMusicException
 import com.shabinder.common.models.corsApi
 import com.shabinder.common.models.event.coroutines.SuspendableEvent
 import com.shabinder.common.models.event.coroutines.map
@@ -41,7 +41,7 @@ interface JioSaavnRequests {
         preferredQuality: AudioQuality
     ): SuspendableEvent<Pair<String, AudioQuality>, Throwable> = searchForSong(trackName).map { songs ->
         val bestMatch = sortByBestMatch(songs, trackName, trackArtists).keys.firstOrNull()
-            ?: throw SpotiFlyerException.DownloadLinkFetchFailed("No SAAVN Match Found for $trackName")
+            ?: throw SSPMusicException.DownloadLinkFetchFailed("No SAAVN Match Found for $trackName")
 
         var audioQuality: AudioQuality = AudioQuality.KBPS160
         val m4aLink: String by getSongFromID(bestMatch).map { song ->

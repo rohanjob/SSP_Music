@@ -1,7 +1,7 @@
 package com.shabinder.common.providers.sound_cloud.requests
 
 import com.shabinder.common.core_components.utils.getFinalUrl
-import com.shabinder.common.models.SpotiFlyerException
+import com.shabinder.common.models.SSPMusicException
 import com.shabinder.common.models.soundcloud.resolvemodel.SoundCloudResolveResponseBase
 import com.shabinder.common.models.soundcloud.resolvemodel.SoundCloudResolveResponseBase.SoundCloudResolveResponsePlaylist
 import com.shabinder.common.models.soundcloud.resolvemodel.SoundCloudResolveResponseBase.SoundCloudResolveResponseTrack
@@ -41,7 +41,7 @@ interface SoundCloudRequests {
                 is SoundCloudResolveResponsePlaylist -> {
                     populatePlaylist()
                 }
-                else -> throw SpotiFlyerException.FeatureNotImplementedYet()
+                else -> throw SSPMusicException.FeatureNotImplementedYet()
             }
         }
     }
@@ -51,10 +51,10 @@ interface SoundCloudRequests {
         val track = populateTrackInfo()
 
         if (track.policy == "BLOCK")
-            throw SpotiFlyerException.GeoLocationBlocked(extraInfo = "Use VPN to access ${track.title}")
+            throw SSPMusicException.GeoLocationBlocked(extraInfo = "Use VPN to access ${track.title}")
 
         if (!track.streamable)
-            throw SpotiFlyerException.LinkInvalid("\nSound Cloud Reports that ${track.title} is not streamable !\n")
+            throw SSPMusicException.LinkInvalid("\nSound Cloud Reports that ${track.title} is not streamable !\n")
 
         return track
     }

@@ -26,7 +26,7 @@ import org.koin.dsl.module
 actual fun databaseModule() = module {
     single {
         val driver = AndroidSqliteDriver(Database.Schema, get(), "Database.db")
-        SpotiFlyerDatabase(Database(driver))
+        SSPMusicDatabase(Database(driver))
     }
 }
 actual fun getLogger(): Logger = LogcatLogger()

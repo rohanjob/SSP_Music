@@ -9,4 +9,4 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "spotiflyer-build"
+rootProject.name = "sspmusic-build"

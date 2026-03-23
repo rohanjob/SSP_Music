@@ -22,7 +22,7 @@ import com.shabinder.common.core_components.file_manager.finalOutputDir
 import com.shabinder.common.core_components.file_manager.getImageCachePath
 import com.shabinder.common.models.DownloadStatus
 import com.shabinder.common.models.PlatformQueryResult
-import com.shabinder.common.models.SpotiFlyerException
+import com.shabinder.common.models.SSPMusicException
 import com.shabinder.common.models.TrackDetails
 import com.shabinder.common.models.event.coroutines.SuspendableEvent
 import com.shabinder.common.models.gaana.GaanaTrack
@@ -47,7 +47,7 @@ class GaanaProvider(
 
         // Error
         if (type == "Error" || link == "Error") {
-            throw SpotiFlyerException.LinkInvalid()
+            throw SSPMusicException.LinkInvalid()
         }
 
         gaanaSearch(

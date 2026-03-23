@@ -32,7 +32,7 @@ import com.shabinder.common.uikit.Dialog
 import com.shabinder.common.uikit.OpenCollectiveLogo
 import com.shabinder.common.uikit.PaypalLogo
 import com.shabinder.common.uikit.RazorPay
-import com.shabinder.common.uikit.configurations.SpotiFlyerTypography
+import com.shabinder.common.uikit.configurations.SSPMusicTypography
 import com.shabinder.common.uikit.configurations.colorAccent
 
 typealias DonationDialogCallBacks = Triple<openAction, dismissAction, snoozeAction>
@@ -76,7 +76,7 @@ fun DonationDialog(
             Column(Modifier.padding(16.dp)) {
                 Text(
                     Strings.supportUs(),
-                    style = SpotiFlyerTypography.h5,
+                    style = SSPMusicTypography.h5,
                     textAlign = TextAlign.Center,
                     color = colorAccent,
                     modifier = Modifier
@@ -87,7 +87,7 @@ fun DonationDialog(
                     modifier = Modifier.fillMaxWidth().clickable(
                         onClick = {
                             onDismiss()
-                            Actions.instance.openPlatform("", "https://opencollective.com/spotiflyer/donate")
+                            Actions.instance.openPlatform("", "https://opencollective.com/sspmusic/donate")
                         }
                     )
                         .padding(vertical = 6.dp)
@@ -97,11 +97,11 @@ fun DonationDialog(
                     Column {
                         Text(
                             text = "Open Collective",
-                            style = SpotiFlyerTypography.h6
+                            style = SSPMusicTypography.h6
                         )
                         Text(
                             text = Strings.worldWideDonations(),
-                            style = SpotiFlyerTypography.subtitle2
+                            style = SSPMusicTypography.subtitle2
                         )
                     }
                 }
@@ -120,11 +120,11 @@ fun DonationDialog(
                     Column {
                         Text(
                             text = "Paypal",
-                            style = SpotiFlyerTypography.h6
+                            style = SSPMusicTypography.h6
                         )
                         Text(
                             text = Strings.worldWideDonations(),
-                            style = SpotiFlyerTypography.subtitle2
+                            style = SSPMusicTypography.subtitle2
                         )
                     }
                 }
@@ -143,11 +143,11 @@ fun DonationDialog(
                     Column {
                         Text(
                             text = "RazorPay",
-                            style = SpotiFlyerTypography.h6
+                            style = SSPMusicTypography.h6
                         )
                         Text(
                             text = "${Strings.indianDonations()} (UPI / PayTM / PhonePe / Cards).",
-                            style = SpotiFlyerTypography.subtitle2
+                            style = SSPMusicTypography.subtitle2
                         )
                     }
                 }

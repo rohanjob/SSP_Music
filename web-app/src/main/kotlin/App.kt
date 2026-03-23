@@ -27,7 +27,7 @@ import com.shabinder.common.di.ApplicationInit
 import com.shabinder.common.models.Actions
 import com.shabinder.common.models.PlatformActions
 import com.shabinder.common.models.TrackDetails
-import com.shabinder.common.root.SpotiFlyerRoot
+import com.shabinder.common.root.SSPMusicRoot
 import com.shabinder.database.Database
 import extras.renderableChild
 import react.PropsWithChildren
@@ -60,8 +60,8 @@ class App(props: AppProps) : RComponent<AppProps, State>(props) {
         renderableChild(RootR::class, root)
     }
 
-    private val root = SpotiFlyerRoot(ctx,
-        object : SpotiFlyerRoot.Dependencies {
+    private val root = SSPMusicRoot(ctx,
+        object : SSPMusicRoot.Dependencies {
             override val storeFactory: StoreFactory = LoggingStoreFactory(DefaultStoreFactory)
             override val fetchQuery = dependencies.fetchPlatformQueryResult
             override val fileManager = dependencies.fileManager

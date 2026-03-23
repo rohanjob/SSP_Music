@@ -44,14 +44,14 @@ import com.shabinder.common.models.PlatformActions
 import com.shabinder.common.models.TrackDetails
 import com.shabinder.common.models.Actions
 import com.shabinder.common.providers.FetchPlatformQueryResult
-import com.shabinder.common.root.SpotiFlyerRoot
+import com.shabinder.common.root.SSPMusicRoot
 import com.shabinder.common.translations.Strings
-import com.shabinder.common.uikit.SpotiFlyerLogo
-import com.shabinder.common.uikit.configurations.SpotiFlyerColors
-import com.shabinder.common.uikit.configurations.SpotiFlyerShapes
-import com.shabinder.common.uikit.configurations.SpotiFlyerTypography
+import com.shabinder.common.uikit.SSPMusicLogo
+import com.shabinder.common.uikit.configurations.SSPMusicColors
+import com.shabinder.common.uikit.configurations.SSPMusicShapes
+import com.shabinder.common.uikit.configurations.SSPMusicTypography
 import com.shabinder.common.uikit.configurations.colorOffWhite
-import com.shabinder.common.uikit.screens.SpotiFlyerRootContent
+import com.shabinder.common.uikit.screens.SSPMusicRootContent
 import com.shabinder.database.Database
 import kotlinx.coroutines.runBlocking
 import java.awt.Desktop
@@ -69,12 +69,12 @@ private lateinit var appWindow: ComposeWindow
 @OptIn(ExperimentalDecomposeApi::class)
 fun main() {
     val lifecycle = LifecycleRegistry()
-    val rootComponent = spotiFlyerRoot(DefaultComponentContext(lifecycle))
+    val rootComponent = sspMusicRoot(DefaultComponentContext(lifecycle))
     val windowState = WindowState(width = 450.dp, height = 800.dp)
     singleWindowApplication(
-        title = "SpotiFlyer",
+        title = "SSP Music",
         state = windowState,
-        icon = BitmapPainter(useResource("drawable/spotiflyer.png", ::loadImageBitmap))
+        icon = BitmapPainter(useResource("drawable/sspmusic.png", ::loadImageBitmap))
     ) {
         appWindow = window
         LifecycleController(lifecycle, windowState)
@@ -84,11 +84,11 @@ fun main() {
             contentColor = colorOffWhite
         ) {
             MaterialTheme(
-                colors = SpotiFlyerColors,
-                typography = SpotiFlyerTypography,
-                shapes = SpotiFlyerShapes
+                colors = SSPMusicColors,
+                typography = SSPMusicTypography,
+                shapes = SSPMusicShapes
             ) {
-                val root: SpotiFlyerRoot = SpotiFlyerRootContent(rootComponent)
+                val root: SSPMusicRoot = SSPMusicRootContent(rootComponent)
                 showToast = root.callBacks::showToast
 
 
@@ -103,13 +103,13 @@ fun main() {
     }
 
     // Download Tracking for Desktop Apps for Now will be measured using `GitHub Releases`
-    // https://tooomm.github.io/github-release-stats/?username=Shabinder&repository=SpotiFlyer
+    // https://tooomm.github.io/github-release-stats/?username=Shabinder&repository=SSPMusic
 }
 
-private fun spotiFlyerRoot(componentContext: ComponentContext): SpotiFlyerRoot =
-    SpotiFlyerRoot(
+private fun sspMusicRoot(componentContext: ComponentContext): SSPMusicRoot =
+    SSPMusicRoot(
         componentContext = componentContext,
-        dependencies = object : SpotiFlyerRoot.Dependencies {
+        dependencies = object : SSPMusicRoot.Dependencies {
             override val appInit: ApplicationInit = koin.get()
             override val storeFactory = DefaultStoreFactory()
             override val fetchQuery: FetchPlatformQueryResult = koin.get()
@@ -159,7 +159,7 @@ private fun spotiFlyerRoot(componentContext: ComponentContext): SpotiFlyerRoot =
                     openLink("https://razorpay.com/payment-button/pl_GnKuuDBdBu0ank/view/?utm_source=payment_button&utm_medium=button&utm_campaign=payment_button")
                 }
 
-                override fun shareApp() = openLink("https://github.com/Shabinder/SpotiFlyer")
+                override fun shareApp() = openLink("https://github.com/Shabinder/SSPMusic")
                 override fun copyToClipboard(text: String) {
                     val data = StringSelection(text)
                     val cb: Clipboard = Toolkit.getDefaultToolkit().systemClipboard

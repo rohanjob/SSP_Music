@@ -22,7 +22,7 @@ import com.shabinder.common.core_components.file_manager.FileManager
 import com.shabinder.common.core_components.file_manager.downloadFile
 import com.shabinder.common.models.DownloadResult
 import com.shabinder.common.models.DownloadStatus
-import com.shabinder.common.models.SpotiFlyerException
+import com.shabinder.common.models.SSPMusicException
 import com.shabinder.common.models.TrackDetails
 import kotlinx.coroutines.flow.collect
 
@@ -46,7 +46,7 @@ actual suspend fun downloadTracks(
                                         set(
                                             trackDetails.title,
                                             DownloadStatus.Failed(
-                                                it.cause ?: SpotiFlyerException.UnknownReason(it.cause)
+                                                it.cause ?: SSPMusicException.UnknownReason(it.cause)
                                             )
                                         )
                                     }

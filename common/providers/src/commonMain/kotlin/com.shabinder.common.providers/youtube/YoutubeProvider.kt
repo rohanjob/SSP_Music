@@ -22,7 +22,7 @@ import com.shabinder.common.core_components.file_manager.finalOutputDir
 import com.shabinder.common.core_components.file_manager.getImageCachePath
 import com.shabinder.common.models.DownloadStatus
 import com.shabinder.common.models.PlatformQueryResult
-import com.shabinder.common.models.SpotiFlyerException
+import com.shabinder.common.models.SSPMusicException
 import com.shabinder.common.models.TrackDetails
 import com.shabinder.common.models.event.coroutines.SuspendableEvent
 import com.shabinder.common.models.spotify.Source
@@ -45,7 +45,7 @@ class YoutubeProvider(
 ) {
     val ytDownloader: YoutubeDownloader = YoutubeDownloader(
         enableCORSProxy = true,
-        CORSProxyAddress = "https://cors.spotiflyer.ml/cors/"
+        CORSProxyAddress = "https://cors.sspmusic.ml/cors/"
     )
 
     /*
@@ -86,7 +86,7 @@ class YoutubeProvider(
                 )
             } else {
                 logger.d { "Your Youtube Link is not of a Video!!" }
-                SuspendableEvent.error(SpotiFlyerException.LinkInvalid(fullLink))
+                SuspendableEvent.error(SSPMusicException.LinkInvalid(fullLink))
             }
         }
     }
@@ -205,7 +205,7 @@ class YoutubeProvider(
         var validM4aLink: String? = null
         var audioQuality: Quality = Quality.KBPS128
 
-        val ex = SpotiFlyerException.DownloadLinkFetchFailed("Manual Extraction Failed for VideoID: $videoId")
+        val ex = SSPMusicException.DownloadLinkFetchFailed("Manual Extraction Failed for VideoID: $videoId")
         while (validM4aLink.isNullOrEmpty() && retryCount > 0) {
             val m4aLink = ytDownloader.getVideo(videoId).getM4aLink()?.also {
                 audioQuality =

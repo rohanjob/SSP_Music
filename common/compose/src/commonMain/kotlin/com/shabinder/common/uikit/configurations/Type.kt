@@ -26,7 +26,7 @@ import androidx.compose.ui.unit.sp
 expect fun montserratFont(): FontFamily
 expect fun pristineFont(): FontFamily
 
-val SpotiFlyerTypography = Typography(
+val SSPMusicTypography = Typography(
     h1 = TextStyle(
         fontFamily = montserratFont(),
         fontSize = 96.sp,

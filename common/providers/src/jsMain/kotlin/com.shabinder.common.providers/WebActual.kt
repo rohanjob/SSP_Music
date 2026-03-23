@@ -43,7 +43,7 @@ actual suspend fun downloadTracks(
                             }
                             is DownloadResult.Error -> {
                                 allTracksStatus[track.title] =
-                                    DownloadStatus.Failed(it.cause ?: SpotiFlyerException.UnknownReason(it.cause))
+                                    DownloadStatus.Failed(it.cause ?: SSPMusicException.UnknownReason(it.cause))
                                 println("Download Error: ${track.title}")
                             }
                             is DownloadResult.Progress -> {

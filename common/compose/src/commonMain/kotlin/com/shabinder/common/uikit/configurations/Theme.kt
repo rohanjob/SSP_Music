@@ -20,11 +20,11 @@ import androidx.compose.material.MaterialTheme
 import androidx.compose.runtime.Composable
 
 @Composable
-fun SpotiFlyerTheme(content: @Composable () -> Unit) {
+fun SSPMusicTheme(content: @Composable () -> Unit) {
     MaterialTheme(
-        colors = SpotiFlyerColors,
-        typography = SpotiFlyerTypography,
-        shapes = SpotiFlyerShapes,
+        colors = SSPMusicColors,
+        typography = SSPMusicTypography,
+        shapes = SSPMusicShapes,
         content = content
     )
 }

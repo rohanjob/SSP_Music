@@ -1,4 +1,4 @@
-title = SpotiFlyer
+title = SSPMusic
 about = アプリケーションについて
 history = 履歴
 donate = 寄付する
@@ -33,7 +33,7 @@ queued = キューへ追加済み
 setDownloadDirectory = ダウンロード場所を指定
 downloadDirectorySetTo = ダウンロード場所は次の通りです: {0}
 noWriteAccess = 次の場所には書き込み権限が与えられていません: {0} 、 設定を戻しています。
-shareMessage = さあ、この至高のダウンローダーを見てみてください！  http://github.com/Shabinder/SpotiFlyer
+shareMessage = さあ、この至高のダウンローダーを見てみてください！  http://github.com/Shabinder/SSPMusic
 grantAnalytics = アクセス権限を与える
 noInternetConnection = インターネット接続がありません!
 checkInternetConnection = インターネットに接続できているか確認してください。
@@ -46,7 +46,7 @@ backgroundRunningReason = システムに中断させられることなくすべ
 no = 許可しない
 yes = 許可する
 
-acraNotificationTitle = 申し訳ありません、 SpotiFlyerがクラッシュしました。
+acraNotificationTitle = 申し訳ありません、 SSPMusicがクラッシュしました。
 acraNotificationText = アプリ開発者に是非クラッシュレポートを送信してください。 このような残念な出来事は起こらなくなるでしょう。
 
 albumArt = アルバムアート
@@ -77,7 +77,7 @@ featureUnImplemented = Feature not yet implemented.
 minute = min
 second = sec
 
-spotiflyerLogo = SpotiFlyer Logo
+sspmusicLogo = SSPMusic Logo
 backButton = Back Button
 infoTab = Info Tab
 historyTab = History Tab

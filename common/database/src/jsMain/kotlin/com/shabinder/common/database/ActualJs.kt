@@ -20,5 +20,5 @@ import co.touchlab.kermit.CommonLogger
 import co.touchlab.kermit.Logger
 import org.koin.dsl.module
 
-actual fun databaseModule() = module { single { SpotiFlyerDatabase(null) } }
+actual fun databaseModule() = module { single { SSPMusicDatabase(null) } }
 actual fun getLogger(): Logger = CommonLogger()

@@ -29,7 +29,7 @@ import com.shabinder.common.core_components.preference_manager.PreferenceManager
 import com.shabinder.common.core_components.removeAllTags
 import com.shabinder.common.core_components.setId3v1Tags
 import com.shabinder.common.core_components.setId3v2TagsAndSaveFile
-import com.shabinder.common.database.SpotiFlyerDatabase
+import com.shabinder.common.database.SSPMusicDatabase
 import com.shabinder.common.models.Actions
 import com.shabinder.common.models.DownloadStatus
 import com.shabinder.common.models.TrackDetails
@@ -68,7 +68,7 @@ class DesktopFileManager(
     override val logger: Kermit,
     override val preferenceManager: PreferenceManager,
     override val mediaConverter: MediaConverter,
-    spotiFlyerDatabase: SpotiFlyerDatabase,
+    sspMusicDatabase: SSPMusicDatabase,
 ) : FileManager {
 
     init {
@@ -78,12 +78,12 @@ class DesktopFileManager(
     override fun fileSeparator(): String = File.separator
 
     override fun imageCacheDir(): String = System.getProperty("user.home") +
-            fileSeparator() + "SpotiFlyer/.images" + fileSeparator()
+            fileSeparator() + "SSPMusic/.images" + fileSeparator()
 
     private val defaultBaseDir = System.getProperty("user.home")
 
     override fun defaultDir(): String = (preferenceManager.downloadDir ?: defaultBaseDir) + fileSeparator() +
-            "SpotiFlyer" + fileSeparator()
+            "SSP Music" + fileSeparator()
 
     override fun isPresent(path: String): Boolean = File(path).exists()
 
@@ -220,7 +220,7 @@ class DesktopFileManager(
         }
     }
 
-    override val db: Database? = spotiFlyerDatabase.instance
+    override val db: Database? = sspMusicDatabase.instance
 }
 
 fun BufferedImage.toImageBitmap() = Image.makeFromEncoded(

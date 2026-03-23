@@ -1,7 +1,7 @@
 package com.shabinder.common.di
 
 import co.touchlab.kermit.Kermit
-import com.shabinder.common.database.SpotiFlyerDatabase
+import com.shabinder.common.database.SSPMusicDatabase
 import com.shabinder.common.di.preference.PreferenceManager
 import com.shabinder.common.models.TrackDetails
 import com.shabinder.database.Database
@@ -25,7 +25,7 @@ import platform.UIKit.UIImageJPEGRepresentation
 actual class Dir actual constructor(
     val logger: Kermit,
     private val preferenceManager: PreferenceManager,
-    spotiFlyerDatabase: SpotiFlyerDatabase,
+    sspMusicDatabase: SSPMusicDatabase,
 ) {
 
     actual fun isPresent(path: String): Boolean = NSFileManager.defaultManager.fileExistsAtPath(path)
@@ -36,18 +36,18 @@ actual class Dir actual constructor(
 
     // TODO Error Handling
     actual fun defaultDir(): String = (preferenceManager.downloadDir ?: defaultBaseDir) +
-        fileSeparator() + "SpotiFlyer" + fileSeparator()
+        fileSeparator() + "SSP Music" + fileSeparator()
 
     private val defaultDirURL: NSURL by lazy {
         val musicDir = NSFileManager.defaultManager.URLForDirectory(NSMusicDirectory, NSUserDomainMask, null, true, null)!!
-        musicDir.URLByAppendingPathComponent("SpotiFlyer", true)!!
+        musicDir.URLByAppendingPathComponent("SSP Music", true)!!
     }
 
     actual fun imageCacheDir(): String = imageCacheURL.path!! + fileSeparator()
 
     private val imageCacheURL: NSURL by lazy {
         val cacheDir = NSFileManager.defaultManager.URLForDirectory(NSCachesDirectory, NSUserDomainMask, null, true, null)
-        cacheDir?.URLByAppendingPathComponent("SpotiFlyer", true)!!
+        cacheDir?.URLByAppendingPathComponent("SSP Music", true)!!
     }
 
     actual fun createDirectory(dirPath: String) {
@@ -176,5 +176,5 @@ actual class Dir actual constructor(
         // TODO
     }
 
-    actual val db: Database? = spotiFlyerDatabase.instance
+    actual val db: Database? = sspMusicDatabase.instance
 }

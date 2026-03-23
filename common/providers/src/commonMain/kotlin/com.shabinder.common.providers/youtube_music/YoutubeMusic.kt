@@ -20,7 +20,7 @@ import co.touchlab.kermit.Kermit
 import com.shabinder.common.core_components.file_manager.FileManager
 import com.shabinder.common.models.AudioFormat
 import com.shabinder.common.models.AudioQuality
-import com.shabinder.common.models.SpotiFlyerException
+import com.shabinder.common.models.SSPMusicException
 import com.shabinder.common.models.TrackDetails
 import com.shabinder.common.models.YoutubeTrack
 import com.shabinder.common.models.corsApi
@@ -107,7 +107,7 @@ class YoutubeMusic constructor(
                 trackArtists = trackDetails.artists,
                 trackDurationSec = trackDetails.durationSec
             ).also { logger.d("YT-M Matches:") { it.entries.joinToString("\n") { "${it.key} --- ${it.value}" } } }.keys.firstOrNull()
-                ?: throw SpotiFlyerException.NoMatchFound(trackDetails.title)
+                ?: throw SSPMusicException.NoMatchFound(trackDetails.title)
         }
 
     private suspend fun getYTTracks(query: String): SuspendableEvent<List<YoutubeTrack>, Throwable> =
@@ -179,7 +179,7 @@ class YoutubeMusic constructor(
                 ! Songs details are ALWAYS in the following order:
                 !       0 - Name
                 !       1 - Type (Song)
-                !       2 - com.shabinder.spotiflyer.models.gaana.Artist
+                !       2 - com.shabinder.sspmusic.models.gaana.Artist
                 !       3 - Album
                 !       4 - Duration (mm:ss)
                 !
