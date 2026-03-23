@@ -140,4 +140,3 @@ Credits
 Disclaimer
 ----
 Downloading copyright songs may be illegal in your country. This tool is for educational purposes only and was created only to show how Music Platform's Apis like Spotify's API can be exploited to download music. Please support the artists by buying their music.
-
